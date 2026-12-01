@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "slug": "2026-12-01",
+  "title": "Ship Bytes - December 1, 2026",
+  "subject": "Ship Bytes - Maritime tech news, one byte at a time",
+  "published_date": "2026-12-01",
+  "intro": "Fleet-scale cyber automation, secure bunker-meter data pipelines, crew-installed machinery sensors, an open-source AIS anomaly stack and hydrodynamically normalised tanker performance data.",
+  "image": {
+    "url": "https://www.dropbox.com/scl/fo/ry05g9ow61zsroacmfdi1/AJcsXkGtzq3J8ONf0f0rJR8?dl=1&preview=2026-12-01_cover.jpg&rlkey=t1aod2y9bdclzg5y0d9y08tk8",
+    "sha256": "5f93f9258953643de279b79fabeac66810d1e6ac342343531661f24ed4408fe3",
+    "type": "generated",
+    "alt": "Connected merchant vessel with onboard compute, sensor gateways, cyber-secure workstations and ship-to-shore data links.",
+    "credit": "Ship Bytes",
+    "source_url": null,
+    "usage": "generated illustration"
+  },
+  "stories": [
+    {
+      "slug": "anglo-eastern-cyber-automation",
+      "title": "Anglo-Eastern automates cyber workflows across more than 10,000 fleet and shore assets",
+      "byte": "Anglo-Eastern is using Rapid7 tooling and about 80 automated workflows across more than 10,000 IT assets, cutting penetration-test finding validation from two or three days to four to six hours while retaining analyst approval.",
+      "summary": "The shipmanager says its automation covers vulnerability management as well as operational controls such as granting seafarers temporary permission to use USB devices onboard. Findings are associated with individual vessels and shipowners for client reporting, and a cybersecurity analyst reviews AI-assisted validation before final approval. Anglo-Eastern has more than 700 vessels under full technical management, although the announcement describes the combined fleet-and-shore asset estate rather than claiming that every vessel uses an identical stack. It also does not disclose which Rapid7 products handle each workflow or the model architecture behind the AI validation.",
+      "why_it_matters": "The useful lesson is workflow scale, not AI branding: fleet cyber teams can automate repetitive validation and access-control tasks while preserving a human decision point and vessel-level traceability.",
+      "source_name": "Splash247",
+      "source_url": "https://splash247.com/anglo-eastern-deploys-ai-to-cut-cybersecurity-workload/",
+      "source_type": "external",
+      "published_at": "2026-11-30T00:00:00Z",
+      "image": {
+        "url": "https://www.dropbox.com/scl/fo/ry05g9ow61zsroacmfdi1/AJcsXkGtzq3J8ONf0f0rJR8?dl=1&preview=2026-12-01_anglo-eastern-cyber-automation.jpg&rlkey=t1aod2y9bdclzg5y0d9y08tk8",
+        "sha256": "691128c275c2aed4a272f92ba6f6abce56a91df6031a361bcac68486ae019e7e",
+        "type": "generated",
+        "alt": "Maritime cybersecurity analyst reviewing fleet asset status, automated validation workflows and a controlled USB-access request.",
+        "credit": "Ship Bytes",
+        "source_url": null,
+        "usage": "generated illustration"
+      }
+    },
+    {
+      "slug": "mpa-mass-flow-data-testbed",
+      "title": "Singapore opens four-month onboard testbed for secure bunker-meter data pipelines",
+      "byte": "MPA Singapore is seeking mature hardware and software for at least four months of operational testing on bunker tankers, covering secure mass-flow-meter capture, local storage and API delivery to whitelisted e-BDN and MPA systems.",
+      "summary": "Each proposal must cover one MPA-licensed bunker craft and integrate with an approved mass flow meter, a whitelisted electronic Bunker Delivery Note solution and an MPA-designated system. Meter records must be captured and stored securely onboard, then transmitted through APIs. The programme will assess data integrity with Singapore's National Metrology Centre, alongside transmission reliability, cybersecurity, interoperability and operational performance under real bunkering conditions. MPA explicitly excludes early-stage concepts and visual prototypes; the intended inputs are existing or sufficiently mature deployable systems.",
+      "why_it_matters": "This turns digital bunkering from a document interface into a tested vessel data chain. Vendors must prove the meter-to-edge-to-API path, not just demonstrate a dashboard ashore.",
+      "source_name": "Maritime and Port Authority of Singapore",
+      "source_url": "https://www.mpa.gov.sg/digital-bunkering-phase-2-call-for-proposals-for-test-bedding-projects",
+      "source_type": "external",
+      "published_at": "2026-11-26T00:00:00Z",
+      "image": {
+        "url": "https://www.dropbox.com/scl/fo/ry05g9ow61zsroacmfdi1/AJcsXkGtzq3J8ONf0f0rJR8?dl=1&preview=2026-12-01_mpa-mass-flow-data-testbed.jpg&rlkey=t1aod2y9bdclzg5y0d9y08tk8",
+        "sha256": "a0532728d6c261887326d23f1eccc4b3a523518367490c90c1a058d96fd1c00d",
+        "type": "generated",
+        "alt": "Bunker tanker mass flow meter and rugged edge computer sending secure metering records during a Singapore fuel-transfer operation.",
+        "credit": "Ship Bytes",
+        "source_url": null,
+        "usage": "generated illustration"
+      }
+    },
+    {
+      "slug": "knl-flicq-sensor-gateway",
+      "title": "KNL and FLICQ package magnetic machinery sensors with a ship-to-shore gateway",
+      "byte": "The new vessel IoT package combines crew-installed magnetic FLICQ SmartEdge sensors, local AI processing and a KNL COLLECT gateway that sends machinery condition data to users onboard and fleet teams ashore.",
+      "summary": "Installation is designed around magnetically attaching a SmartEdge sensor directly to a machinery asset rather than wiring a permanent monitoring system during a yard period. The sensor records equipment data and runs local algorithms before forwarding results to the KNL COLLECT device, which provides the onward communications path to the vessel and shore organisation. The public announcement positions the package for real-time condition monitoring and predictive alerts, but does not publish the sensor modalities, local radio protocol, inference model, update mechanism or an installed-fleet count. Those omissions should be checked before treating the package as a replacement for a classed machinery monitoring system.",
+      "why_it_matters": "A low-installation sensor-to-gateway path could make brownfield machinery monitoring practical on smaller fleets. Its value will depend on protocol transparency, offline behaviour and how alerts integrate with existing maintenance systems.",
+      "source_name": "World Ports Organization",
+      "source_url": "https://www.worldports.org/vessel-iot-package-announced-by-knl-and-flicq/",
+      "source_type": "external",
+      "published_at": "2026-11-27T00:00:00Z",
+      "image": {
+        "url": "https://www.dropbox.com/scl/fo/ry05g9ow61zsroacmfdi1/AJcsXkGtzq3J8ONf0f0rJR8?dl=1&preview=2026-12-01_knl-flicq-sensor-gateway.jpg&rlkey=t1aod2y9bdclzg5y0d9y08tk8",
+        "sha256": "7c9d6b73909120caea3be8661d86066cd5a6c3156011ed624006562d6898788b",
+        "type": "generated",
+        "alt": "Ship engineer attaching a magnetic condition sensor to an engine-room pump beside a rugged onboard telemetry gateway.",
+        "credit": "Ship Bytes",
+        "source_url": null,
+        "usage": "generated illustration"
+      }
+    },
+    {
+      "slug": "navisight-ais-anomaly",
+      "title": "NAVISIGHT publishes an Apache-licensed AIS anomaly-detection stack",
+      "byte": "NAVISIGHT has released preprocessing, training, HNSW retrieval, evaluation and dashboard code for a self-supervised AIS anomaly framework trained on nearly 192 million observations and evaluated with 300 original-counterfactual trajectory pairs.",
+      "summary": "The research prototype converts trajectory windows into 128-dimensional behavioural embeddings with a masked-autoencoder Transformer, then performs cohort-aware approximate nearest-neighbour retrieval using Hierarchical Navigable Small World indexing. It combines AIS movement with weather and geospatial context and includes a Streamlit dashboard, counterfactual simulations and chronological train, calibration and test splits. The repository reports AUROC 0.9309 for its behavioural-drift channel, but the positive cases were controlled synthetic perturbations such as loitering, coastal creep and dead-reckoning drift; the figure is not an independently verified real-incident detection rate. The code is public under Apache 2.0 and the associated manuscript is listed as submitted and under review.",
+      "why_it_matters": "Teams can inspect and reproduce the full data pipeline instead of evaluating a black-box maritime AI claim. The synthetic benchmark caveat makes it suitable for research and controlled pilots, not unqualified operational deployment.",
+      "source_name": "NAVISIGHT GitHub repository",
+      "source_url": "https://github.com/Korunil/navisight",
+      "source_type": "external",
+      "published_at": "2026-11-30T00:00:00Z",
+      "image": {
+        "url": "https://www.dropbox.com/scl/fo/ry05g9ow61zsroacmfdi1/AJcsXkGtzq3J8ONf0f0rJR8?dl=1&preview=2026-12-01_navisight-ais-anomaly.jpg&rlkey=t1aod2y9bdclzg5y0d9y08tk8",
+        "sha256": "cc1bc2c49583e81df59992fe7597b8b1eb8bb44c90c91a062a0077d67bc02c50",
+        "type": "generated",
+        "alt": "Maritime data engineer comparing an unusual AIS trajectory with historical vessel tracks and weather context.",
+        "credit": "Ship Bytes",
+        "source_url": null,
+        "usage": "generated illustration"
+      }
+    },
+    {
+      "slug": "teekay-seatrend-performance",
+      "title": "Teekay renews continuous SeaTrend hull-performance monitoring",
+      "byte": "Teekay, Hempel and FORCE Technology have extended their SeaTrend programme, which continuously analyses tanker operating data and applies hydrodynamic models to normalise hull, propeller and coating performance over time.",
+      "summary": "The collaboration began in 2017 and uses FORCE Technology's commercially available SeaTrend platform across Teekay operations. Continuous vessel data is normalised with hydrodynamic models so the partners can compare performance under changing loading and weather conditions, distinguish hull and propeller fouling effects, and assess Hempel's silicone-based Hempaguard coatings. The renewed agreement continues a production data workflow rather than announcing a new pilot. It does not disclose the number of connected ships, onboard data-acquisition architecture, sampling intervals or independently measured savings, so the technical value lies in the long-running normalised dataset and verification method rather than a quantified efficiency claim.",
+      "why_it_matters": "Longitudinal, normalised data is what turns hull-condition monitoring into evidence for cleaning, coating and maintenance decisions. The missing interface and fleet-scale details remain important questions for IT integration teams.",
+      "source_name": "Ship Management International",
+      "source_url": "https://www.shipmanagementinternational.com/news/tbrmz45hnwada7t-czyek-6xhk3-7nld4-ln6lp-86xpj-katwy-dc8nj-dgek5-c8zgn",
+      "source_type": "external",
+      "published_at": "2026-11-27T00:00:00Z",
+      "image": {
+        "url": "https://www.dropbox.com/scl/fo/ry05g9ow61zsroacmfdi1/AJcsXkGtzq3J8ONf0f0rJR8?dl=1&preview=2026-12-01_teekay-seatrend-performance.jpg&rlkey=t1aod2y9bdclzg5y0d9y08tk8",
+        "sha256": "87136a2c855ca7286b5fea90a6cb7ff908b996d66514a7d85b6dfd6bdde403da",
+        "type": "generated",
+        "alt": "Tanker performance engineer reviewing hydrodynamically normalised hull-condition and vessel-efficiency data.",
+        "credit": "Ship Bytes",
+        "source_url": null,
+        "usage": "generated illustration"
+      }
+    }
+  ]
+}
