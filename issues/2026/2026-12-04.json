@@ -1,0 +1,99 @@
+{
+  "schema_version": 1,
+  "slug": "2026-12-04",
+  "title": "Ship Bytes - December 4, 2026",
+  "subject": "Ship Bytes - Maritime tech news, one byte at a time",
+  "published_date": "2026-12-04",
+  "intro": "Offline vessel-management agents, radar edge computing for bridge decision support, a dedicated assurance route for unmanned surface vessels and a proposed 100 MW floating data-centre deployment.",
+  "image": {
+    "url": "https://www.dropbox.com/scl/fo/ry05g9ow61zsroacmfdi1/AJcsXkGtzq3J8ONf0f0rJR8?dl=1&preview=2026-12-04_cover.jpg&rlkey=t1aod2y9bdclzg5y0d9y08tk8",
+    "sha256": "53cc7bd375884dc05947bb9ae3660f4948d1db9fed6efad7292765496cd96c2f",
+    "type": "generated",
+    "alt": "Merchant vessel operating with onboard edge compute, secure network links and resilient maritime infrastructure.",
+    "credit": "Ship Bytes",
+    "source_url": null,
+    "usage": "Generated editorial illustration."
+  },
+  "stories": [
+    {
+      "slug": "helm-admiral-offline-agent",
+      "title": "Helm adds offline voice workflows and MCP access to its vessel-management platform",
+      "byte": "Helm Operations has opened Admiral in beta inside Helm CONNECT, adding text and voice workflows, offline onboard use and an MCP server for external AI tools while enforcing existing user permissions and audit logs.",
+      "summary": "Admiral is built into Helm CONNECT and is intended to find and explain operational data, analyse records, draft entries and assist with setup and administration. Helm says it can ingest general-arrangement drawings, spreadsheets and data from shipyards or previous owners, while an MCP server exposes authorised Helm CONNECT functions to tools including Claude, ChatGPT and Copilot. Onboard capabilities are described as fully offline. Permissions are inherited from Helm CONNECT and actions are logged against the user; Helm also says customer data remains in its secure cloud and is not supplied to model providers for training. The beta is limited to selected customers, with general availability planned for the end of Q1 2027. The release does not explain the local model runtime, cache or synchronisation design, which should be established before treating offline operation as an architectural guarantee.",
+      "why_it_matters": "Offline operation, inherited permissions, per-user audit trails and MCP access are material platform changes for vessel IT. The missing local-runtime and synchronisation details are the main deployment questions.",
+      "source_name": "Helm Operations",
+      "source_url": "https://www.helmoperations.com/news/helm-operations-launches-admiral",
+      "source_type": "external",
+      "published_at": "2026-12-01T00:00:00Z",
+      "image": {
+        "url": "https://www.dropbox.com/scl/fo/ry05g9ow61zsroacmfdi1/AJcsXkGtzq3J8ONf0f0rJR8?dl=1&preview=2026-12-04_helm-admiral-offline-agent.jpg&rlkey=t1aod2y9bdclzg5y0d9y08tk8",
+        "sha256": "8ad82d52127270c651284af62e617a418f291dd198c6c1ead18611e39fe25501",
+        "type": "generated",
+        "alt": "Ship engineer using a voice-enabled rugged tablet beside an offline edge computer and vessel-management terminal.",
+        "credit": "Ship Bytes",
+        "source_url": null,
+        "usage": "Generated editorial illustration."
+      }
+    },
+    {
+      "slug": "accurate-drishtipatha-edge",
+      "title": "Drishtipatha puts radar collision analysis on an NVIDIA Orin bridge edge computer",
+      "byte": "Accurate Industrial Controls launched Drishtipatha in INTEGRATE and COMPLETE configurations, using NVIDIA Orin processing, radar targets and CPA/TCPA analysis to issue COLREG-aware alerts without controlling steering or propulsion.",
+      "summary": "Drishtipatha is a bridge co-navigator that processes radar targets on an NVIDIA Orin-class edge computer and presents closest-point-of-approach and time-to-closest-point-of-approach analysis on a rugged display. The INTEGRATE configuration consumes compatible existing radar and navigation feeds; COMPLETE adds a dedicated radar and navigation-sensor package. Cameras are not required, although optional sensors can be added. The system uses red, amber and green audio-visual warnings and produces COLREG-aware manoeuvre recommendations, but leaves steering and propulsion with the bridge team. Accurate says the underlying ISACA autonomy architecture received an Indian Register of Shipping Statement of Compliance after sea trials; that should not be read as type approval for every Drishtipatha installation or interface combination.",
+      "why_it_matters": "This is a concrete brownfield sensor-to-edge-compute architecture rather than an unspecified autonomy claim. Interface compatibility, failure behaviour and the exact certification boundary remain the integration checks.",
+      "source_name": "Accurate Industrial Controls",
+      "source_url": "https://maritime-executive.com/corporate/accurate-launches-wheelhouse-co-navigator-to-test-autonomy-from-bridge",
+      "source_type": "external",
+      "published_at": "2026-12-02T00:00:00Z",
+      "image": {
+        "url": "https://www.dropbox.com/scl/fo/ry05g9ow61zsroacmfdi1/AJcsXkGtzq3J8ONf0f0rJR8?dl=1&preview=2026-12-04_accurate-drishtipatha-edge.jpg&rlkey=t1aod2y9bdclzg5y0d9y08tk8",
+        "sha256": "76b77e808de9502dd1d623c8d7731ad48df2afe530a1b07b0fce24279d98476f",
+        "type": "generated",
+        "alt": "Bridge officer reviewing radar collision analysis on a rugged display beside a compact edge computer.",
+        "credit": "Ship Bytes",
+        "source_url": null,
+        "usage": "Generated editorial illustration."
+      }
+    },
+    {
+      "slug": "abs-usv-requirements",
+      "title": "ABS publishes dedicated fallback and remote-control requirements for USVs under 500 GT",
+      "byte": "ABS has issued a goal-based USV framework covering autonomous and remote-control functions, machinery and safe fallback states, with classification for vessels under 500 GT and optional I3P certification below 24 metres.",
+      "summary": "The new ABS Requirements for Unmanned Surface Vessels establish a dedicated assurance route for commercial and government craft below 500 gross tonnage that carry no crew or passengers during normal operation. The goal-based framework covers structures, machinery, onboard systems, autonomous and remote-control functions, and safe fallback when normal control or communications are degraded. Vessels below 500 GT can pursue ABS classification. Units below 24 metres may instead select independent third-party I3P certification. The requirements are not a product approval: designers still need to demonstrate how the integrated control, communications, machinery and fallback architecture satisfies the functional safety goals for the specific vessel.",
+      "why_it_matters": "USV architects now have a concrete assurance target for degraded states, remote control and integrated system design, not just a demonstration framework.",
+      "source_name": "ABS",
+      "source_url": "https://pressreleases.eagle.org/news/abs-publishes-requirements-for-unmanned-surface-vessels",
+      "source_type": "external",
+      "published_at": "2026-12-02T00:00:00Z",
+      "image": {
+        "url": "https://www.dropbox.com/scl/fo/ry05g9ow61zsroacmfdi1/AJcsXkGtzq3J8ONf0f0rJR8?dl=1&preview=2026-12-04_abs-usv-requirements.jpg&rlkey=t1aod2y9bdclzg5y0d9y08tk8",
+        "sha256": "482d4e495e2298e48fa08743257891d297952f68e91d5364ff399e0fbe384847",
+        "type": "generated",
+        "alt": "Unmanned surface vessel with redundant onboard control computers and remote-operations communications hardware.",
+        "credit": "Ship Bytes",
+        "source_url": null,
+        "usage": "Generated editorial illustration."
+      }
+    },
+    {
+      "slug": "samsung-floating-data-centre",
+      "title": "Samsung advances two 50 MW floating data-centre units for a Texas river",
+      "byte": "Samsung Heavy Industries says the design for two proposed 50 MW floating data-centre units is nearing completion, with fabrication planned in Korea and deployment on a sheltered Texas river if an end-user contract is signed.",
+      "summary": "Samsung Heavy Industries and Mousterian are developing two 50 MW floating data-centre units for a proposed Texas river site, with a potential US hyperscale tenant. Samsung would fabricate the marine units in Korea using a standardised shipbuilding process and integrate equipment before deployment. Earlier design disclosures describe non-evaporative cooling intended to avoid drinking-water consumption and wastewater discharge, plus onboard generation intended to reduce dependence on onshore power infrastructure. The current report says design work is nearly complete and targets the second quarter of 2028, but construction remains conditional on an end-user contract. This is therefore a developed infrastructure design, not a confirmed build order.",
+      "why_it_matters": "A 100 MW floating deployment moves shipyard fabrication into hyperscale infrastructure. Power, cooling, fibre resilience, physical security and river-site environmental constraints become one integrated architecture.",
+      "source_name": "Data Center Dynamics",
+      "source_url": "https://www.datacenterdynamics.com/en/news/hyperscaler-could-lease-floating-data-center-being-built-by-samsung-heavy-industries-and-mousterian/",
+      "source_type": "external",
+      "published_at": "2026-12-02T00:00:00Z",
+      "image": {
+        "url": "https://www.dropbox.com/scl/fo/ry05g9ow61zsroacmfdi1/AJcsXkGtzq3J8ONf0f0rJR8?dl=1&preview=2026-12-04_samsung-floating-data-centre.jpg&rlkey=t1aod2y9bdclzg5y0d9y08tk8",
+        "sha256": "f74e17dff6271819892ff31252c9c061e2aafee56875e11a73238a8235ce673e",
+        "type": "generated",
+        "alt": "Floating data-centre platform with modular server halls, redundant cooling, grid connection and shore fibre.",
+        "credit": "Ship Bytes",
+        "source_url": null,
+        "usage": "Generated editorial illustration."
+      }
+    }
+  ]
+}
