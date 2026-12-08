@@ -1,0 +1,139 @@
+{
+  "schema_version": 1,
+  "slug": "2026-12-08",
+  "title": "Ship Bytes - December 8, 2026",
+  "subject": "Ship Bytes - Maritime tech news, one byte at a time",
+  "published_date": "2026-12-08",
+  "intro": "Type-approved shipboard network hardware, in-service vessel cyber monitoring, low-SWaP USV edge compute, resilient digital-VHF navigation and two orbital data-processing architectures for maritime surveillance.",
+  "image": {
+    "sha256": "6552aa3a44de4ca93d75a429ba3f923d9d2b69810977aa8e2c90c1910600b131",
+    "type": "generated",
+    "alt": "Merchant-vessel bridge and shipboard network cabinet at blue hour.",
+    "credit": "Ship Bytes",
+    "source_url": null,
+    "usage": "Generated editorial illustration.",
+    "url": "https://www.dropbox.com/scl/fo/ry05g9ow61zsroacmfdi1/AJcsXkGtzq3J8ONf0f0rJR8?dl=1&preview=2026-12-08_cover.jpg&rlkey=t1aod2y9bdclzg5y0d9y08tk8"
+  },
+  "stories": [
+    {
+      "slug": "robustel-mg460-network",
+      "title": "Robustel completes DNV-approved MG460 shipboard network family",
+      "byte": "Robustel's MG460 Switch has received DNV Type Approval, completing a gateway, forwarder and switch family assessed against IEC 61162-460 Edition 3.0 for secure Ethernet-based navigation and radio networks.",
+      "summary": "The MG460 Switch joins the already approved MG460 Gateway and MG460 Forwarder, giving integrators a single-vendor set of components for security-zone boundaries, inter-segment routing and endpoint connectivity. The switch provides eight Gigabit Ethernet ports and two 1/2.5 Gbps SFP interfaces, with IEEE 802.1Q VLANs, ACLs, IEEE 802.1X, MAC filtering and port-security controls. Its management design includes secure boot, dual firmware images, encrypted configuration backup and remote security-event logging. Hardware details include redundant power inputs, fanless construction and a -40°C to +75°C operating range. DNV assessed all three products against IEC 61162-460 Edition 3.0; the forwarder and switch also underwent IACS UR E10 environmental testing. Equipment approval does not make the complete vessel network compliant: topology, configuration, installation and the controls around connected systems still determine the ship-level result.",
+      "why_it_matters": "This supplies class-assessed building blocks for segmented bridge and navigation networks, reducing component qualification work while leaving the actual security architecture in the integrator's hands.",
+      "source_name": "Robustel",
+      "source_url": "https://robustel.com/robustel-achieves-dnv-type-approval-across-its-complete-mg460-maritime-cybersecurity-portfolio/",
+      "source_type": "external",
+      "published_at": "2026-12-07T00:00:00Z",
+      "image": {
+        "sha256": "d53494be70902a0d949a255bc2eb000d31bcf7b38818b93d5bd3816ed4c3c48f",
+        "type": "generated",
+        "alt": "Rugged managed Ethernet switch with copper, fibre and redundant-power connections in a shipboard cabinet.",
+        "credit": "Ship Bytes",
+        "source_url": null,
+        "usage": "Generated editorial illustration.",
+        "url": "https://www.dropbox.com/scl/fo/ry05g9ow61zsroacmfdi1/AJcsXkGtzq3J8ONf0f0rJR8?dl=1&preview=2026-12-08_robustel-mg460-network.jpg&rlkey=t1aod2y9bdclzg5y0d9y08tk8"
+      }
+    },
+    {
+      "slug": "cytur-in-service-cyber",
+      "title": "CYTUR extends vessel cyber monitoring to ships already in service",
+      "byte": "CYTUR plans to add CYTUR-MG Lite for monitoring cyber risk after onboard equipment and communications changes, alongside automated threat-modelling documents and equipment-level SBOM records.",
+      "summary": "The expansion moves CYTUR beyond pre-delivery verification for newbuilds. CYTUR-MG Lite is intended to track security risk introduced when operational vessels replace equipment or change communications systems. For newbuilds, CYTUR-TM Threat Modeler analyses threats during design and construction, automates classification-society documentation and supports rechecking identified risks and mitigations during sea trials. CYTUR also plans equipment-level security bill-of-materials support. Its full CYTUR-MG monitoring system received Lloyd's Register Digital Twin Ready Approval in Principle in May 2026 and Korean Register type approval in September. The public announcement does not disclose MG Lite's collection method, supported protocols, appliance footprint or offline behaviour, so those remain procurement questions rather than assumed capabilities.",
+      "why_it_matters": "Brownfield fleets need change-aware cyber inventory and monitoring, not controls limited to newbuild delivery. The missing protocol and deployment details are the main technical due-diligence items.",
+      "source_name": "Smart Maritime Network",
+      "source_url": "https://smartmaritimenetwork.com/2026/12/04/cytur-expands-cybersecurity-offering-to-in-service-vessels/",
+      "source_type": "external",
+      "published_at": "2026-12-04T00:00:00Z",
+      "image": {
+        "sha256": "f5a7180397f043f44811eb801e6e3278130f088775646a7ef00d89fec949aa44",
+        "type": "generated",
+        "alt": "Vessel IT engineer reviewing segmented IT and OT networks from a shipboard security workstation.",
+        "credit": "Ship Bytes",
+        "source_url": null,
+        "usage": "Generated editorial illustration.",
+        "url": "https://www.dropbox.com/scl/fo/ry05g9ow61zsroacmfdi1/AJcsXkGtzq3J8ONf0f0rJR8?dl=1&preview=2026-12-08_cytur-in-service-cyber.jpg&rlkey=t1aod2y9bdclzg5y0d9y08tk8"
+      }
+    },
+    {
+      "slug": "maris-tech-jupiter-usv-edge",
+      "title": "Jupiter edge-compute modules move from USV integration test to repeat order",
+      "byte": "Maris-Tech received initial and follow-on orders for Jupiter edge-computing modules after USV integration testing, putting multi-channel H.264/H.265 processing and low-latency Ethernet streaming into an unmanned maritime deployment.",
+      "summary": "Maris-Tech disclosed an initial order on 1 December and a follow-on order from the same unnamed customer on 7 December after integration and testing for an unmanned surface vessel. The announcement does not identify which Jupiter variant is installed. Across the product family, Jupiter provides miniature video edge processing with H.264/H.265 encoding, decoding and recording, Ethernet streaming using UDP, RTP or RTSP, forward-error correction and browser or API control through Ethernet and serial interfaces. Jupiter AI adds a 26 TOPS Hailo-8 accelerator for onboard detection and tracking; Jupiter Nano is a dual-channel low-SWaP codec. The deployment confirms product-family adoption but not the selected board, channel count, environmental qualification or production scale.",
+      "why_it_matters": "This is a concrete USV edge-compute integration rather than an autonomy concept. Architects still need the exact module, thermal envelope, sensor interfaces and redundancy design before assessing it as a reusable platform pattern.",
+      "source_name": "U.S. Securities and Exchange Commission",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1872964/000118518526005813/maristechex99-1.htm",
+      "source_type": "external",
+      "published_at": "2026-12-07T00:00:00Z",
+      "image": {
+        "sha256": "5980d5753144bc1c64fb4f747e3a95be3ef9131a818eea0f902a51b92090f361",
+        "type": "generated",
+        "alt": "Compact rugged edge computer connected to cameras and Ethernet interfaces inside an unmanned surface vessel.",
+        "credit": "Ship Bytes",
+        "source_url": null,
+        "usage": "Generated editorial illustration.",
+        "url": "https://www.dropbox.com/scl/fo/ry05g9ow61zsroacmfdi1/AJcsXkGtzq3J8ONf0f0rJR8?dl=1&preview=2026-12-08_maris-tech-jupiter-usv-edge.jpg&rlkey=t1aod2y9bdclzg5y0d9y08tk8"
+      }
+    },
+    {
+      "slug": "imo-digital-vhf-r-mode",
+      "title": "IMO and ITU advance digital VHF transition and VDES-based backup positioning",
+      "byte": "IMO and ITU-R have aligned work on digital VHF voice and completed a report on VDES R-Mode, which derives vessel position from VHF infrastructure when satellite navigation is disrupted.",
+      "summary": "At ITU-R Working Party 5B, the organisations advanced technical and spectrum work for moving maritime VHF voice from analogue to digital while maintaining interoperability for ships and coast stations. IMO's transition scheme is due before MSC 112 in December 2026, while the related spectrum and regulatory measures are being prepared for WRC-31. ITU-R also finalised a report on R-Mode over the VHF Data Exchange System. R-Mode uses VDES signals as an alternative positioning source when GNSS is unavailable or degraded; MSC 112 is expected to consider performance standards for shipborne receivers. Separate study work will address radio and spectrum requirements for Maritime Autonomous Surface Ships during the 2027-2031 cycle. This is standards development, not a deployable service announcement, but it establishes the interfaces and equipment requirements vendors will have to follow.",
+      "why_it_matters": "Digital VHF and VDES-based positioning affect radio replacement cycles, bridge integration and PNT resilience. The transition plan will determine how long mixed analogue and digital estates must coexist.",
+      "source_name": "International Maritime Organization",
+      "source_url": "https://www.imo.org/en/mediacentre/pages/whatsnew-2545.aspx",
+      "source_type": "external",
+      "published_at": "2026-12-04T00:00:00Z",
+      "image": {
+        "sha256": "d060d1db5519c03a16d0858c735cffac84d68f2eec62a1d4d225a95cefa0de66",
+        "type": "generated",
+        "alt": "Ship bridge with modern VHF radio and redundant navigation equipment operating in degraded satellite conditions.",
+        "credit": "Ship Bytes",
+        "source_url": null,
+        "usage": "Generated editorial illustration.",
+        "url": "https://www.dropbox.com/scl/fo/ry05g9ow61zsroacmfdi1/AJcsXkGtzq3J8ONf0f0rJR8?dl=1&preview=2026-12-08_imo-digital-vhf-r-mode.jpg&rlkey=t1aod2y9bdclzg5y0d9y08tk8"
+      }
+    },
+    {
+      "slug": "ubotica-orbital-sar-compute",
+      "title": "Planned orbital compute trial will process maritime SAR data on another operator's satellite",
+      "byte": "Ubotica, Phantom Space and Synspective plan to move StriX SAR data across inter-satellite links to Phantom Cloud compute nodes, fuse it with AIS or optical data and autonomously cue follow-up observations without ground processing.",
+      "summary": "The planned demonstration separates sensing from processing: a Synspective third-generation StriX satellite collects synthetic-aperture radar data, sends it over an inter-satellite link to one of Phantom Space's first Phantom Cloud satellites, and Ubotica's hardware and software stack performs AI processing there. Results can return to Synspective spacecraft over the same links or downlink to ground stations. For maritime surveillance, the companies describe fusing SAR detections with AIS records or Phantom Cloud camera imagery, then using vessel speed, heading and appearance to cue another satellite autonomously. This is currently a letter of intent for a future mission, not an operational service or measured latency result.",
+      "why_it_matters": "It treats satellites as distributed compute and data-movement infrastructure. If demonstrated, operators could add processing to existing sensors without redesigning every observation spacecraft or waiting for a ground round trip.",
+      "source_name": "Ubotica",
+      "source_url": "https://www.ubotica.com/news/ubotica-phantom-space-and-synspective-to-demonstrate-distributed-orbital-compute-to-enable-ai-powered-synthetic-aperture-radar-intelligence",
+      "source_type": "external",
+      "published_at": "2026-12-03T00:00:00Z",
+      "image": {
+        "sha256": "bbe09381d0c827cdc0e7eb43810daced8c0c7f3dfea9a32fcd7e7b353a79b0c2",
+        "type": "generated",
+        "alt": "Two low-Earth-orbit satellites exchanging radar data while detecting a vessel below.",
+        "credit": "Ship Bytes",
+        "source_url": null,
+        "usage": "Generated editorial illustration.",
+        "url": "https://www.dropbox.com/scl/fo/ry05g9ow61zsroacmfdi1/AJcsXkGtzq3J8ONf0f0rJR8?dl=1&preview=2026-12-08_ubotica-orbital-sar-compute.jpg&rlkey=t1aod2y9bdclzg5y0d9y08tk8"
+      }
+    },
+    {
+      "slug": "mda-chorus-vessel-detection",
+      "title": "MDA launches C-band and X-band satellites with onboard vessel-detection processing planned",
+      "byte": "MDA Space has launched a C-band SAR satellite and an ICEYE-supplied X-band satellite for CHORUS, with commissioning underway and onboard C-band vessel-detection processing intended to output compact target reports.",
+      "summary": "The two spacecraft launched on 4 December and join RADARSAT-2 in the CHORUS architecture. MDA built the C-band satellite, while ICEYE supplied the X-band spacecraft. The C-band platform is intended to demonstrate vessel detection onboard processing, converting radar signals into vessel-detection reports in orbit rather than requiring the full raw-data path through ground processing. MDA's wider design describes direct delivery of those reports to maritime users, a 700 km maximum imaging swath and sub-metre high-resolution modes, although service configuration will determine which capability is used for a task. Satellite separation and first contact are confirmed; commissioning is in progress and commercial operations are expected in 2027, so performance and delivery latency are not yet operationally demonstrated.",
+      "why_it_matters": "Onboard SAR processing changes the maritime data pipeline from image downlink and shore analysis to compact target reports that can reach users faster and consume less downstream bandwidth.",
+      "source_name": "MDA Space",
+      "source_url": "https://mda.space/article/mda-space-successfully-launches-satellites-for-mda-chorus-constellation",
+      "source_type": "external",
+      "published_at": "2026-12-04T00:00:00Z",
+      "image": {
+        "sha256": "c807afe3e7fb3cc06f067704d04cc8993789cdc0962f33d34bb6df9c5ce41d10",
+        "type": "generated",
+        "alt": "C-band radar satellite processing vessel detections in orbit and transmitting a report to a ship.",
+        "credit": "Ship Bytes",
+        "source_url": null,
+        "usage": "Generated editorial illustration.",
+        "url": "https://www.dropbox.com/scl/fo/ry05g9ow61zsroacmfdi1/AJcsXkGtzq3J8ONf0f0rJR8?dl=1&preview=2026-12-08_mda-chorus-vessel-detection.jpg&rlkey=t1aod2y9bdclzg5y0d9y08tk8"
+      }
+    }
+  ]
+}
