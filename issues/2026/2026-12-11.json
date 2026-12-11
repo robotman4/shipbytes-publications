@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "slug": "2026-12-11",
+  "title": "Ship Bytes - December 11, 2026",
+  "subject": "Ship Bytes - Maritime tech news, one byte at a time",
+  "published_date": "2026-12-11",
+  "intro": "A class-approved shipboard security terminal, the first OneWeb constellation-renewal launch, a governed connector for legacy maritime data, offline-first dry-dock updates and a 32-vessel telemetry platform.",
+  "image": {
+    "sha256": "748bc4dc27854359d73dc8a3616fe0e4b7b6da9f28f6b9ca7d99a29a0e9b8a8c",
+    "type": "generated",
+    "alt": "Merchant-vessel bridge, shipboard network cabinet and satellite link at blue hour.",
+    "credit": "Ship Bytes",
+    "source_url": null,
+    "usage": "Generated editorial illustration.",
+    "url": "https://www.dropbox.com/scl/fo/ry05g9ow61zsroacmfdi1/AJcsXkGtzq3J8ONf0f0rJR8?dl=1&preview=2026-12-11_cover.jpg&rlkey=t1aod2y9bdclzg5y0d9y08tk8"
+  },
+  "stories": [
+    {
+      "slug": "china-satcom-firewall",
+      "title": "China Satcom terminal receives CCS Level III shipboard firewall approval",
+      "byte": "Sino Satellite Communications has received the first CCS Type Approval Certificate for a Level III shipboard network firewall, covering a terminal that combines multi-link connectivity, boundary isolation, access control and local edge compute.",
+      "summary": "The China Classification Society approval follows testing of Sino Satellite Communications' Hai Xing Zhi He terminal. The appliance combines satellite connectivity with multiple communications links, network-boundary isolation, secure access control and onboard edge computing. CCS Level III is the society's highest current shipboard-firewall protection level. In addition to lower-level requirements, it calls for active-active redundancy, network-boundary protection, distributed-denial-of-service defence and resistance to high-intensity attacks. The public announcement does not disclose throughput, interface counts, supported VPN or routing protocols, or whether the active-active design is stateful, so those remain procurement questions.",
+      "why_it_matters": "This puts class-approved security, connectivity and compute in one shipboard appliance. Architects still need performance and failover details before treating it as a zone-boundary platform.",
+      "source_name": "Smart Maritime Network",
+      "source_url": "https://smartmaritimenetwork.com/2026/12/10/china-satcom-subsidiary-receives-first-ccs-approval-shipboard-firewall/",
+      "source_type": "external",
+      "published_at": "2026-12-10T00:00:00Z",
+      "image": {
+        "sha256": "ebd83970de63c151039455f1c26151d6ef787bb8f5c84691c670a7b989ee269a",
+        "type": "generated",
+        "alt": "Redundant shipboard firewall appliances and segmented network cabling in a marine equipment cabinet.",
+        "credit": "Ship Bytes",
+        "source_url": null,
+        "usage": "Generated editorial illustration.",
+        "url": "https://www.dropbox.com/scl/fo/ry05g9ow61zsroacmfdi1/AJcsXkGtzq3J8ONf0f0rJR8?dl=1&preview=2026-12-11_china-satcom-firewall.jpg&rlkey=t1aod2y9bdclzg5y0d9y08tk8"
+      }
+    },
+    {
+      "slug": "eutelsat-oneweb-renewal",
+      "title": "Eutelsat begins OneWeb constellation renewal with 32 satellites",
+      "byte": "Eutelsat launched and acquired signals from 32 new OneWeb LEO satellites, the first deployment in a 669-satellite renewal programme intended to maintain and extend the network used by maritime customers.",
+      "summary": "The 32 Airbus-built spacecraft launched aboard a SpaceX Falcon 9 from Vandenberg Space Force Base on 7 December, and Eutelsat confirmed signal acquisition from all of them. This was OneWeb's 21st launch and the first under a 669-satellite replacement and enhancement programme. The operational constellation already contains more than 600 LEO satellites; Eutelsat also operates 31 GEO satellites following its 2023 combination with OneWeb. The launch adds renewal capacity rather than introducing a new vessel terminal or tariff, and the announcement gives no maritime-specific capacity, beam, latency or coverage figures.",
+      "why_it_matters": "Constellation renewal is lifecycle infrastructure for fleets that now depend on LEO as a WAN bearer. It reduces continuity risk, but it does not remove the need for multi-bearer routing and local application resilience.",
+      "source_name": "Eutelsat",
+      "source_url": "https://www.eutelsat.com/es/media-press/media-centre/news/eutelsat-successfully-launches-32-new-satellites-opening-a-new",
+      "source_type": "external",
+      "published_at": "2026-12-07T00:00:00Z",
+      "image": {
+        "sha256": "a780f04e48d79da5cb2281b7eb86ed3a2c6b2e1176a6c0e4d35066ed72c835a6",
+        "type": "generated",
+        "alt": "Low Earth orbit communications satellite above a connected merchant vessel.",
+        "credit": "Ship Bytes",
+        "source_url": null,
+        "usage": "Generated editorial illustration.",
+        "url": "https://www.dropbox.com/scl/fo/ry05g9ow61zsroacmfdi1/AJcsXkGtzq3J8ONf0f0rJR8?dl=1&preview=2026-12-11_eutelsat-oneweb-renewal.jpg&rlkey=t1aod2y9bdclzg5y0d9y08tk8"
+      }
+    },
+    {
+      "slug": "orion-ai-erp-connector",
+      "title": "Orion adds a governed query layer across maritime ERP data",
+      "byte": "Orion Marine Concepts' AI ERP Connector reads database schemas and queries SQL databases, APIs and JSON files through one natural-language interface, with access controls at role, module and table level.",
+      "summary": "The connector sits above existing payroll, finance, procurement, crewing and maintenance applications rather than replacing them. It reads tables, fields and relationships, then retrieves data across SQL databases, APIs and JSON files. Results can be returned as tables, charts or reports and exported to CSV, Excel or PDF. Permissions can be scoped by role, application module and database table. Orion says its wider systems have supported more than 1,500 vessels and that its fleet-performance product integrates with DNV's Veracity platform. The launch does not disclose the language model, hosting location, data-retention policy, prompt-injection controls, connector authentication model or audit-log format, which are material security questions before production use.",
+      "why_it_matters": "This is an integration layer over heterogeneous fleet systems, not another rip-and-replace ERP. Its value depends on identity boundaries, data lineage and verifiable query results.",
+      "source_name": "Digital Ship",
+      "source_url": "https://thedigitalship.com/news/electronics-navigation/orion-marine-concepts-launches-ai-connector-that-lets-ship-managers-query-every-system-in-plain-language/",
+      "source_type": "external",
+      "published_at": "2026-12-08T00:00:00Z",
+      "image": {
+        "sha256": "5476ab2bf858e684501028c48154d7e3080a7107236484abc8e7d5b3b58360df",
+        "type": "generated",
+        "alt": "Fleet IT architect reviewing a governed integration layer joining databases and APIs.",
+        "credit": "Ship Bytes",
+        "source_url": null,
+        "usage": "Generated editorial illustration.",
+        "url": "https://www.dropbox.com/scl/fo/ry05g9ow61zsroacmfdi1/AJcsXkGtzq3J8ONf0f0rJR8?dl=1&preview=2026-12-11_orion-ai-erp-connector.jpg&rlkey=t1aod2y9bdclzg5y0d9y08tk8"
+      }
+    },
+    {
+      "slug": "bassnet-projects-offline",
+      "title": "BASSnet Projects App adds offline dry-dock updates and resynchronisation",
+      "byte": "BASS Software has released Android and iOS clients for its Projects module that keep dry-dock jobs available offline, accept field updates and attachments, then synchronise with BASSnet when connectivity returns.",
+      "summary": "The new BASSnet Projects App lets vessel managers, superintendents and crew read and update dry-docking jobs and tasks from mobile devices in the yard. It supports offline work and later synchronisation with the BASSnet Fleet Management System. Users can make single or batch progress updates, add unplanned jobs, attach photographs, comments, files and audio, search and group work, and generate daily progress reports. The announcement confirms Android and iOS availability but does not describe conflict resolution, encryption at rest, mobile-device-management controls, local retention limits or how attachments are queued over constrained links.",
+      "why_it_matters": "Offline-first behaviour is the important architecture change. It removes continuous WAN availability from the critical path, but sync conflict and endpoint-security behaviour still need testing.",
+      "source_name": "BASS Software",
+      "source_url": "https://www.bassnet.no/insight/new-bassnet-projects-app-simplifies-dry-docking-management/",
+      "source_type": "external",
+      "published_at": "2026-12-09T00:00:00Z",
+      "image": {
+        "sha256": "13f27da437d7c715e916c859f35a7bf0da6f46e8c395e35dec7de80169e0963e",
+        "type": "generated",
+        "alt": "Shipyard superintendent using an offline-capable rugged tablet beside a vessel in dry dock.",
+        "credit": "Ship Bytes",
+        "source_url": null,
+        "usage": "Generated editorial illustration.",
+        "url": "https://www.dropbox.com/scl/fo/ry05g9ow61zsroacmfdi1/AJcsXkGtzq3J8ONf0f0rJR8?dl=1&preview=2026-12-11_bassnet-projects-offline.jpg&rlkey=t1aod2y9bdclzg5y0d9y08tk8"
+      }
+    },
+    {
+      "slug": "ulsan-sidc-data-platform",
+      "title": "Ulsan vessel-data platform connects 32 ships and 100,000 operating records",
+      "byte": "Ulsan's SIDC platform now collects, stores and analyses machinery and operating data from 32 vessels, holding about 100,000 records and supporting vessel-specific prediction models for 15 ships.",
+      "summary": "The Ulsan Information Industry Promotion Agency and its consortium unveiled the Ship Information Data Centre and the MOVIDIK environmental-compliance service on 9 December. SIDC reports links to 32 vessels, roughly 100,000 operating records and a 94.64% data-collection rate; prediction models have been developed for 15 vessels. MOVIDIK forecasts fuel use and operating conditions and calculates Carbon Intensity Indicator performance. A large crude-carrier trial estimated 500.8 tonnes of fuel on the recommended route versus 512.8 tonnes using the conventional route, a 2.34% difference. The programme plans to expand real-vessel data collection to 60 ships and MOVIDIK deployment to 40 by 2027. Public material does not identify shipboard gateway hardware, telemetry protocols, sampling rates, transport security or the storage and model-serving stack.",
+      "why_it_matters": "The useful part is the operating data pipeline and deployment scale, not the AI label. Gateway, protocol and lineage details will determine whether the platform is reusable beyond the pilot fleet.",
+      "source_name": "Korea Economic Daily",
+      "source_url": "https://www.hankyung.com/article/2026120900181",
+      "source_type": "external",
+      "published_at": "2026-12-09T09:44:00Z",
+      "image": {
+        "sha256": "f248fce58c0d6e5bebf70ddfeb6923a8c80029dd55991fec424f67963f8881ae",
+        "type": "generated",
+        "alt": "Vessel machinery and navigation telemetry flowing into a shore-based maritime data platform.",
+        "credit": "Ship Bytes",
+        "source_url": null,
+        "usage": "Generated editorial illustration.",
+        "url": "https://www.dropbox.com/scl/fo/ry05g9ow61zsroacmfdi1/AJcsXkGtzq3J8ONf0f0rJR8?dl=1&preview=2026-12-11_ulsan-sidc-data-platform.jpg&rlkey=t1aod2y9bdclzg5y0d9y08tk8"
+      }
+    }
+  ]
+}
