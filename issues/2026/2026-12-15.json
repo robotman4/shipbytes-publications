@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "slug": "2026-12-15",
+  "title": "Ship Bytes - December 15, 2026",
+  "subject": "Ship Bytes - Maritime tech news, one byte at a time",
+  "published_date": "2026-12-15",
+  "intro": "X-band radar enters a maritime digital-twin data pipeline, certified smart-container events move into a shared carrier format, and Amazon adds heavy-lift capacity for the next generations of its LEO network.",
+  "image": {
+    "sha256": "e634891c72249e53d60d7d8c51d3c2d5bfcc290c68bd6f671ff96ff720f8fadb",
+    "type": "generated",
+    "alt": "Connected cargo-vessel bridge with radar and satellite communications equipment at blue hour.",
+    "credit": "Ship Bytes",
+    "source_url": null,
+    "usage": "Generated editorial illustration.",
+    "url": "https://www.dropbox.com/scl/fo/ry05g9ow61zsroacmfdi1/AJcsXkGtzq3J8ONf0f0rJR8?dl=1&preview=2026-12-15_cover.jpg&rlkey=t1aod2y9bdclzg5y0d9y08tk8"
+  },
+  "stories": [
+    {
+      "slug": "jrc-radar-data-twin",
+      "title": "JRC exposes X-band radar video for maritime digital-twin research",
+      "byte": "JRC will supply raw video signals and acquisition-interface information from its shipborne X-band radar to Ehime University, which will digitise the analogue feed and use it for wave analysis and a maritime digital twin.",
+      "summary": "Japan Radio Company has joined Ehime University's marine-informatics project with a defined radar-data interface. JRC will provide the X-band radar video signal and the interface information needed to acquire it. The university will configure the equipment, perform analogue-to-digital conversion, analyse waves and evaluate how the resulting data can feed a maritime digital twin. The wider programme brings together Ehime University, Imabari Shipbuilding, local government and other research and industry participants, and is scheduled to run through 31 March 2028. The announcement does not disclose the video format, sampling rate, timestamp source, transport protocol or how radar-derived data will be synchronised with other vessel sensors.",
+      "why_it_matters": "This is a concrete path from proprietary bridge sensor output into a reusable data pipeline. Signal format, timing and interface documentation will determine whether it scales beyond the research installation.",
+      "source_name": "Japan Radio Company",
+      "source_url": "https://www.jrc.co.jp/news/2026/1214-1",
+      "source_type": "external",
+      "published_at": "2026-12-14T00:00:00Z",
+      "image": {
+        "sha256": "9779af26b824dea20755127b6dcb3ac9477009754ed67a4f6e95d99c35d8c6fb",
+        "type": "generated",
+        "alt": "Shipborne X-band radar feeding an acquisition rack and maritime digital-twin workstation.",
+        "credit": "Ship Bytes",
+        "source_url": null,
+        "usage": "Generated editorial illustration.",
+        "url": "https://www.dropbox.com/scl/fo/ry05g9ow61zsroacmfdi1/AJcsXkGtzq3J8ONf0f0rJR8?dl=1&preview=2026-12-15_jrc-radar-data-twin.jpg&rlkey=t1aod2y9bdclzg5y0d9y08tk8"
+      }
+    },
+    {
+      "slug": "balder-dcsa-iot",
+      "title": "Balder certifies smart-container events against DCSA Track & Trace 3.0",
+      "byte": "Balder Technology is the first IoT provider certified as a DCSA Track & Trace 3.0 Event Producer, sending Northstar sensor events from Balder Cloud in the same format as carrier shipment events.",
+      "summary": "Balder's certification covers an event path from its Northstar dry-container sensor through Balder Cloud into DCSA-compatible carrier systems. Northstar reports position, door openings, temperature and shock. Balder Cloud emits those observations in the Track & Trace 3.0 format, allowing them to appear beside gate-in, loading and discharge events without a bespoke mapping for each carrier. DCSA 3.0 adds IoT events such as geolocation, geofence crossings and door status, plus reefer measurements including temperature, setpoint, power state and alarms. The standard is initially available to DCSA members and DCSA+ partners, with public release planned for the second half of 2027. Public material does not identify the sensor's radio bearer, message-delivery guarantees, device identity model or cloud-to-carrier authentication method.",
+      "why_it_matters": "The architectural change is standardised event exchange, not another tracking dashboard. It reduces bilateral integrations, while device identity and delivery semantics remain the important implementation questions.",
+      "source_name": "Container News",
+      "source_url": "https://container-news.com/balder-becomes-first-iot-provider-certified-under-dcsa-track-trace-3-0/",
+      "source_type": "external",
+      "published_at": "2026-12-12T00:00:00Z",
+      "image": {
+        "sha256": "6919645070769d053e246e5009a55d7a085aa690389b385ccac60a6d1847e320",
+        "type": "generated",
+        "alt": "Rugged IoT sensor mounted on a dry-container locking bar at a working terminal.",
+        "credit": "Ship Bytes",
+        "source_url": null,
+        "usage": "Generated editorial illustration.",
+        "url": "https://www.dropbox.com/scl/fo/ry05g9ow61zsroacmfdi1/AJcsXkGtzq3J8ONf0f0rJR8?dl=1&preview=2026-12-15_balder-dcsa-iot.jpg&rlkey=t1aod2y9bdclzg5y0d9y08tk8"
+      }
+    },
+    {
+      "slug": "amazon-leo-launch-capacity",
+      "title": "Amazon adds 70-plus Terran R launches for Leo network expansion",
+      "byte": "Amazon has reserved more than 70 reusable Terran R launches, including 28 firm missions from 2028, to deploy current Leo satellites plus a second-generation constellation planned to exceed 7,000 spacecraft.",
+      "summary": "Amazon's expanded Relativity Space agreement adds reusable heavy-lift capacity to the deployment plan behind its LEO connectivity network. The contract contains 28 firm Terran R missions and makes at least 70 launches available from 2028, on top of more than 200 launches already contracted across multiple providers. Terran R is a two-stage vehicle designed for first-stage reuse and more than 20 metric tonnes to low Earth orbit in its initial configuration. Amazon says Leo Gen 2 will exceed 7,000 larger satellites, while a separate direct-to-device system is being developed for phones and other mobile devices. The company reports more than 1,000 first-generation satellites built and over 400 in orbit. This is network deployment infrastructure rather than a new maritime terminal, service plan or onboard integration.",
+      "why_it_matters": "Launch capacity is a lifecycle dependency for any LEO bearer used at sea. The agreement strengthens Amazon's deployment path, but vessel architects still need maritime terminal, coverage, QoS and multi-bearer integration details.",
+      "source_name": "Amazon",
+      "source_url": "https://www.aboutamazon.com/news/amazon-leo/amazon-leo-relativity-space-terran-r-launches",
+      "source_type": "external",
+      "published_at": "2026-12-10T00:00:00Z",
+      "image": {
+        "sha256": "52375f433b5b486e80e6e0c6832b8127d8d0ce7e2062971121666841e8470c1d",
+        "type": "generated",
+        "alt": "Reusable launch vehicle deploying low-earth-orbit communications satellites above a merchant vessel.",
+        "credit": "Ship Bytes",
+        "source_url": null,
+        "usage": "Generated editorial illustration.",
+        "url": "https://www.dropbox.com/scl/fo/ry05g9ow61zsroacmfdi1/AJcsXkGtzq3J8ONf0f0rJR8?dl=1&preview=2026-12-15_amazon-leo-launch-capacity.jpg&rlkey=t1aod2y9bdclzg5y0d9y08tk8"
+      }
+    }
+  ]
+}
