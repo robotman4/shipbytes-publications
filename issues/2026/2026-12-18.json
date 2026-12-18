@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "slug": "2026-12-18",
+  "title": "Ship Bytes - December 18, 2026",
+  "subject": "Ship Bytes - Maritime tech news, one byte at a time",
+  "published_date": "2026-12-18",
+  "intro": "Vessel OT monitoring gains OEM-backed incident support, fleet IT data becomes queryable through MCP, coastal AIS receivers turn into GNSS-interference sensors, live S-100 products reach the bridge, and a 228-computer simulator suite reproduces cruise-ship bridge and engine systems.",
+  "image": {
+    "url": "https://www.dropbox.com/scl/fo/ry05g9ow61zsroacmfdi1/AJcsXkGtzq3J8ONf0f0rJR8?dl=1&preview=2026-12-18_cover.jpg&rlkey=t1aod2y9bdclzg5y0d9y08tk8",
+    "sha256": "c0b6d778108ca1a87762b967347aaa5df34d834a36eeaf23736d2354b1260629",
+    "type": "generated",
+    "alt": "Connected merchant-vessel bridge with navigation consoles, satellite equipment and an onboard server rack at blue hour.",
+    "credit": "Ship Bytes",
+    "source_url": null,
+    "usage": "Generated editorial illustration."
+  },
+  "stories": [
+    {
+      "slug": "kongsberg-norma-ot-soc",
+      "title": "Kongsberg and NORMA Cyber connect vessel OT monitoring to OEM response",
+      "byte": "Kongsberg Maritime and NORMA Cyber will combine OT monitoring through NORMA Cyber's maritime SOC with Kongsberg system knowledge, integration, upgrades and remote support, starting on selected vessels in Q1 2027.",
+      "summary": "The partners are making an OT-security service available to newbuilds and operating vessels equipped with Kongsberg Maritime systems. NORMA Cyber's dedicated maritime SOC will perform monitoring and threat analysis, while Kongsberg will supply system knowledge and engineering support for detection and incident response. Kongsberg says its part also covers equipment integration, cyber advisory work, upgrades and remote support, creating a defined path from a SOC finding to action on the affected vessel system. Initial implementations are planned on selected vessels in Q1 2027. The announcement does not yet identify the telemetry collection architecture, covered Kongsberg products, deployment topology, pricing or the number of vessels in the first cohort.",
+      "why_it_matters": "A generic SOC alert is difficult to operationalise on proprietary OT. Adding OEM engineering and lifecycle support can shorten the path from detection to a safe, system-specific response, but the missing sensor and network architecture still matters.",
+      "source_name": "Kongsberg Maritime",
+      "source_url": "https://www.kongsbergmaritime.com/no/news-and-events/news-archive/2026/kongsberg-maritime-and-norma-cyber-enter-strategic-partnership-to-strengthen-cyber-resilience-in-the-maritime-industry/",
+      "source_type": "external",
+      "published_at": "2026-12-15T00:00:00Z",
+      "image": {
+        "url": "https://www.dropbox.com/scl/fo/ry05g9ow61zsroacmfdi1/AJcsXkGtzq3J8ONf0f0rJR8?dl=1&preview=2026-12-18_kongsberg-norma-ot-soc.jpg&rlkey=t1aod2y9bdclzg5y0d9y08tk8",
+        "sha256": "0b6d1cbe375d2247802a441ab1285e656151dc94fac4bb9d4c3d36bf51d1c8b6",
+        "type": "generated",
+        "alt": "Shipboard industrial controllers and network switches connected to an OT-security monitoring workstation.",
+        "credit": "Ship Bytes",
+        "source_url": null,
+        "usage": "Generated editorial illustration."
+      }
+    },
+    {
+      "slug": "onenet-fleet-data-mcp",
+      "title": "One Net exposes fleet IT and connectivity data through a read-only MCP server",
+      "byte": "One Net has opened a beta MCP server for abela.io, letting authorised users query vessel connectivity, server health, backups, patch status and data usage from compatible AI assistants without granting write access.",
+      "summary": "After a six-month trial, One Net has made the beta abela Model Context Protocol server available to all abela.io customers. It supports ChatGPT, Claude and other assistants that implement MCP and tool use. The connector is read-only and inherits each user's existing abela permissions, so results are limited by company, vessel and module access. Available data includes connectivity status, data usage, Zwana Nexus backup records, server health and IT patch status. It cannot restart services, modify settings or open support tickets, and security data, Zwana Internet Cafe, abela Drive and abela Pulse are excluded. Data-usage queries span at most 32 days, computer inventory is refreshed daily and switch data may be three days old. The Data Analysis module is required for usage data and abela IT for IT queries.",
+      "why_it_matters": "This is a concrete read-only interface between a maritime IT platform and general-purpose assistants, with permission inheritance and bounded data freshness. It is useful for triage and reporting, but not a control plane.",
+      "source_name": "Smart Maritime Network",
+      "source_url": "https://smartmaritimenetwork.com/2026/12/17/one-net-adds-mcp-access-to-vessel-data-for-ai-platforms/",
+      "source_type": "external",
+      "published_at": "2026-12-17T00:00:00Z",
+      "image": {
+        "url": "https://www.dropbox.com/scl/fo/ry05g9ow61zsroacmfdi1/AJcsXkGtzq3J8ONf0f0rJR8?dl=1&preview=2026-12-18_onenet-fleet-data-mcp.jpg&rlkey=t1aod2y9bdclzg5y0d9y08tk8",
+        "sha256": "35e84e9f026083651521c72186741a51b44291bd37622ceda53f92341cea23ae",
+        "type": "generated",
+        "alt": "Fleet IT engineer querying vessel health data from a shore operations workstation beside network equipment.",
+        "credit": "Ship Bytes",
+        "source_url": null,
+        "usage": "Generated editorial illustration."
+      }
+    },
+    {
+      "slug": "project-norn-gnss-map",
+      "title": "Project NORN will map maritime GNSS interference from fixed coastal receivers",
+      "byte": "Worldwide AIS Network will build a free map of GNSS jamming and spoofing using precisely located shore stations that combine their own GNSS observations with AIS positions broadcast by passing ships.",
+      "summary": "Worldwide AIS Network has joined ESA BIC Denmark and will begin building Project NORN in January 2027. The system will deploy AIS plus GNSS stations at fixed, accurately surveyed coastal sites around Europe and the Baltic. Each station compares the satellite-navigation behaviour at its known position with positions received from nearby vessels over AIS, allowing the network to identify when and where signals are jammed or spoofed at sea level. The project is intended to address a gap in aircraft-derived interference maps, which can miss conditions observed from shore. Worldwide AIS Network says its existing data network sees more than 100,000 vessels per day across over 40 countries. The live-map date, receiver count, detection thresholds, timing architecture and false-positive controls have not been published in the primary announcement.",
+      "why_it_matters": "It turns coastal AIS infrastructure into a distributed PNT-observability layer. A sea-level interference feed could support bridge briefings and incident analysis, provided the project publishes its detection method and data quality controls.",
+      "source_name": "Worldwide AIS Network",
+      "source_url": "https://www.worldwideais.org/post/worldwide-ais-network-aps-joins-esa-bic",
+      "source_type": "external",
+      "published_at": "2026-12-14T00:00:00Z",
+      "image": {
+        "url": "https://www.dropbox.com/scl/fo/ry05g9ow61zsroacmfdi1/AJcsXkGtzq3J8ONf0f0rJR8?dl=1&preview=2026-12-18_project-norn-gnss-map.jpg&rlkey=t1aod2y9bdclzg5y0d9y08tk8",
+        "sha256": "c1115a7189348d0027b31f2771a98ccfe9e7849644fe211a7c08d7ae6e3abde3",
+        "type": "generated",
+        "alt": "Fixed coastal GNSS and AIS monitoring station overlooking merchant vessels in Baltic waters.",
+        "credit": "Ship Bytes",
+        "source_url": null,
+        "usage": "Generated editorial illustration."
+      }
+    },
+    {
+      "slug": "ukho-s100-southampton",
+      "title": "UKHO puts paired S-101 and S-102 navigation products into live service",
+      "byte": "The UK Hydrographic Office has released its first live S-100 products, pairing an IC-ENC-validated S-101 electronic chart with an S-102 bathymetric surface for Southampton on compatible bridge systems.",
+      "summary": "UKHO's Southampton release moves two S-100 product types from trials into operational distribution. The S-101 Electronic Navigational Chart cells passed IC-ENC's established validation process for official ENCs. The S-102 product provides a higher-resolution bathymetric surface that compatible systems can display with the chart, placing detailed seabed depth data beside the information used for passage planning. Trials with mariners, pilots, ports, data providers and equipment manufacturers tested how the datasets render together across systems. Feedback changed production choices including S-101 text placement and the depth-shading options used for interpretation. UKHO is expanding its own coverage and working to distribute S-100 products from other national hydrographic offices.",
+      "why_it_matters": "This is a live multi-layer navigation-data deployment, not another S-100 demonstration. Bridge-system vendors and fleet IT teams now have an operational dataset for testing ingestion, display behaviour and update workflows.",
+      "source_name": "UK Hydrographic Office",
+      "source_url": "https://www.admiralty.co.uk/news/ukho-releases-its-first-s-100-products-navigation-covering-southampton",
+      "source_type": "external",
+      "published_at": "2026-12-14T00:00:00Z",
+      "image": {
+        "url": "https://www.dropbox.com/scl/fo/ry05g9ow61zsroacmfdi1/AJcsXkGtzq3J8ONf0f0rJR8?dl=1&preview=2026-12-18_ukho-s100-southampton.jpg&rlkey=t1aod2y9bdclzg5y0d9y08tk8",
+        "sha256": "2757ea942cbdb199d2d35d9366900ff3b3e1447e0a05186fc11e7e647d6b781e",
+        "type": "generated",
+        "alt": "Bridge navigation display combining electronic-chart geometry with detailed bathymetric depth shading in a port approach.",
+        "credit": "Ship Bytes",
+        "source_url": null,
+        "usage": "Generated editorial illustration."
+      }
+    },
+    {
+      "slug": "wartsila-disney-simulator",
+      "title": "Wärtsilä links 228 computers into Disney's bridge and engine simulator suite",
+      "byte": "Wärtsilä has delivered an NTPRO-based training suite with two bridge simulators, an engine-control-room simulator, 228 computers and 78 86-inch displays reproducing systems used across Disney Cruise Line's vessel classes.",
+      "summary": "The IMAT facility in Italy includes a 38-metre-wide full-scale replica of a Disney Wish-class bridge, a second bridge simulator and an engine-control-room simulator. Wärtsilä NTPRO software drives the simulation, combining photorealistic visualisation, bridge tools and current navigation-system models. Across the suite, 228 computers feed 78 displays, each 86 inches, with roughly 1,712 square feet of combined display area. The digital replicas are tailored to systems and equipment used on each Disney ship class so bridge and engineering teams can run linked real-time scenarios. Disney also provides Wärtsilä simulator technology aboard its vessels for mobile training. The announcement does not disclose the compute topology, synchronisation protocol, rendering distribution, redundancy model or how vessel software baselines are kept aligned with the simulators.",
+      "why_it_matters": "This is maritime simulation as distributed compute and systems integration at meaningful scale. The difficult lifecycle problem is keeping 228 nodes and multiple vessel-class models deterministic, patched and aligned with operational equipment.",
+      "source_name": "Wärtsilä",
+      "source_url": "https://www.wartsila.com/ind/media/news/16-12-2026-wartsila-full-scale-training-simulator-to-support-disney-cruise-line-s-growing-fleet-3824601",
+      "source_type": "external",
+      "published_at": "2026-12-16T09:00:00Z",
+      "image": {
+        "url": "https://www.dropbox.com/scl/fo/ry05g9ow61zsroacmfdi1/AJcsXkGtzq3J8ONf0f0rJR8?dl=1&preview=2026-12-18_wartsila-disney-simulator.jpg&rlkey=t1aod2y9bdclzg5y0d9y08tk8",
+        "sha256": "78470f25dbf89ab33187c9c1a39621bc97171b2c01c04c411e8a27e6337b2d01",
+        "type": "generated",
+        "alt": "Full-mission maritime bridge simulator with panoramic displays, linked workstations and equipment racks.",
+        "credit": "Ship Bytes",
+        "source_url": null,
+        "usage": "Generated editorial illustration."
+      }
+    }
+  ]
+}
