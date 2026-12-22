@@ -1,0 +1,139 @@
+{
+  "schema_version": 1,
+  "slug": "2026-12-22",
+  "title": "Ship Bytes - December 22, 2026",
+  "subject": "Ship Bytes - Maritime tech news, one byte at a time",
+  "published_date": "2026-12-22",
+  "intro": "Integrated automation and remote diagnostics move onto a cruise newbuild, containerised visual navigation runs without GPS, S-122 protected-area data reaches shipboard systems, ABS defines a class path for floating data centres, and two deployments put software assurance and condition monitoring into operational maritime infrastructure.",
+  "image": {
+    "url": "https://www.dropbox.com/scl/fo/ry05g9ow61zsroacmfdi1/AJcsXkGtzq3J8ONf0f0rJR8?dl=1&preview=2026-12-22_cover.jpg&rlkey=t1aod2y9bdclzg5y0d9y08tk8",
+    "sha256": "22dcc0590eb1dadfa445d0404c41664168a6e20c3f369641bd2b1ba6fb24c222",
+    "type": "generated",
+    "alt": "Integrated vessel bridge and server-room infrastructure connected across shipboard control and data systems.",
+    "credit": "Ship Bytes",
+    "source_url": null,
+    "usage": "Generated editorial illustration."
+  },
+  "stories": [
+    {
+      "slug": "mystic-abb-automation",
+      "title": "ABB combines automation, DC power and remote diagnostics on Mystic newbuild",
+      "byte": "Mystic Cruises' 2028 expedition newbuild will use ABB Onboard DC Grid, PEMS, energy storage, bridge control and Remote Diagnostic System around a Høglund automation layer with event playback.",
+      "summary": "The project is ABB's first to integrate Høglund marine automation since acquiring the company in September. A modular Høglund Integrated Automation System, built on ABB control-system hardware, will form the central control layer. The wider scope includes Onboard DC Grid, PEMS power and energy management, energy storage, bridge control, two 4.5 MW Azipod propulsion units and ABB's Remote Diagnostic System. Høglund Playback records and replays system events for troubleshooting and crew training, while the remote-diagnostics service collects and analyses operational data and gives ABB engineers a secure support connection. The vessel is scheduled for delivery in the third quarter of 2028.",
+      "why_it_matters": "This is a consolidated vessel control and support architecture: automation, power management, propulsion telemetry, event replay and shore-side diagnostics are being designed as one lifecycle-managed system rather than separate vendor islands.",
+      "source_name": "ABB",
+      "source_url": "https://www.abb.com/global/en/news/141294/abb-to-supply-integrated-power-propulsion-and-automation-solution-to-mystic-cruises-newbuild",
+      "source_type": "external",
+      "published_at": "2026-12-17T00:00:00Z",
+      "image": {
+        "url": "https://www.dropbox.com/scl/fo/ry05g9ow61zsroacmfdi1/AJcsXkGtzq3J8ONf0f0rJR8?dl=1&preview=2026-12-22_mystic-abb-automation.jpg&rlkey=t1aod2y9bdclzg5y0d9y08tk8",
+        "sha256": "8554b21294a47154a8ecfa83078bfcd2228aad06a45ef34e458435f1c5d603d3",
+        "type": "generated",
+        "alt": "Vessel automation control room with modular controllers, DC power management, energy storage monitoring and a secure remote-diagnostics gateway.",
+        "credit": "Ship Bytes",
+        "source_url": null,
+        "usage": "Generated editorial illustration."
+      }
+    },
+    {
+      "slug": "tera-mayfly-visual-navigation",
+      "title": "Tera packages GPS-independent open-water navigation as a Jetson container",
+      "byte": "Tera AI's Mayfly combines a standard EO camera and consumer IMU in a Docker workload for Jetson Orin or Xavier NX, exporting navigation over MAVLink and reporting 0.14% endpoint error in a 158-plus-kilometre flight test.",
+      "summary": "Mayfly estimates position over open water without GNSS by combining imagery from a standard electro-optical camera with a consumer-grade inertial measurement unit. Tera says its visual foundation model separates platform motion from waves, glare and other moving ocean features, avoiding dependence on a navigation-grade IMU. The software runs as a Docker container on Nvidia Jetson Orin or Xavier NX hardware and connects to an autopilot over MAVLink. In a 44-minute, more-than-158-kilometre fixed-wing test, the company reports endpoint error of 0.14 percent. Testing also covered sea states 1 through 4-plus and strong glare. The published validation is from airborne platforms, including fixed-wing aircraft, Group 2 and 3 UAVs and eVTOL systems, not an installed shipboard deployment.",
+      "why_it_matters": "The implementation is deployable edge software with named compute and integration interfaces, not an opaque navigation claim. Maritime users should still treat the current evidence as an airborne validation until vessel motion, camera placement and long-duration drift are published.",
+      "source_name": "Tera AI",
+      "source_url": "https://www.tera-ai.com/blog/introducing-mayfly-visual-navigation-over-open-water-without-gps",
+      "source_type": "external",
+      "published_at": "2026-12-17T00:00:00Z",
+      "image": {
+        "url": "https://www.dropbox.com/scl/fo/ry05g9ow61zsroacmfdi1/AJcsXkGtzq3J8ONf0f0rJR8?dl=1&preview=2026-12-22_tera-mayfly-visual-navigation.jpg&rlkey=t1aod2y9bdclzg5y0d9y08tk8",
+        "sha256": "23e4f80aa1c228c295ecd3327413a9c22f67edfe4d13497f58f94c6c9bbe11df",
+        "type": "generated",
+        "alt": "Unmanned fixed-wing aircraft using an electro-optical camera for navigation over rough open water.",
+        "credit": "Ship Bytes",
+        "source_url": null,
+        "usage": "Generated editorial illustration."
+      }
+    },
+    {
+      "slug": "china-s122-navigation-data",
+      "title": "China builds national S-122 protected-area data for shipboard display",
+      "byte": "China's North China Sea Navigation Support Center has encoded 394 protected areas and seven restricted areas into a national S-122 dataset while producing 758 S-100 products and testing them over 185 voyages.",
+      "summary": "The North China Sea Navigation Support Center has produced what it describes as China's first national S-122 Marine Protected Areas dataset, encoding 394 protected areas and seven restricted areas for display on compatible shipboard electronic equipment. The broader S-100 programme has generated 758 products for Bohai Bay and Qingdao and run 173 tests across 185 voyages, covering 7,492.7 nautical miles and 12 operational scenarios. The deployment also includes 284 virtual AIS aids to navigation in Liaoning and integrates observations from 54 satellites with the domestic AIS network. The public English-language report does not identify a primary technical release, the S-100 exchange-set distribution mechanism or the shipboard software versions used in trials.",
+      "why_it_matters": "This is a national-scale navigation-data pipeline spanning satellite inputs, AIS distribution and a machine-readable S-122 regulatory layer. The missing exchange and versioning details are the next questions for ECDIS vendors and fleet integration teams.",
+      "source_name": "Smart Maritime Network",
+      "source_url": "https://smartmaritimenetwork.com/2026/12/17/china-develops-national-s-122-dataset-as-s-100-sea-trials-continue/",
+      "source_type": "external",
+      "published_at": "2026-12-17T00:00:00Z",
+      "image": {
+        "url": "https://www.dropbox.com/scl/fo/ry05g9ow61zsroacmfdi1/AJcsXkGtzq3J8ONf0f0rJR8?dl=1&preview=2026-12-22_china-s122-navigation-data.jpg&rlkey=t1aod2y9bdclzg5y0d9y08tk8",
+        "sha256": "84816def242094cb13b65b8ec94b06e170cad583e06d8285149440034aac66c5",
+        "type": "generated",
+        "alt": "Ship bridge electronic chart showing protected-area boundaries, virtual AIS marks and hydrographic data layers.",
+        "credit": "Ship Bytes",
+        "source_url": null,
+        "usage": "Generated editorial illustration."
+      }
+    },
+    {
+      "slug": "abs-floating-data-centers",
+      "title": "ABS defines classification requirements for floating data centres",
+      "byte": "ABS has published a design-to-survey class pathway for marine data centres, combining offshore and barge rules with server-space fire protection and emergency shutdown requirements.",
+      "summary": "ABS has issued its first requirements for classing floating data centres. The framework covers design review, construction and in-service survey, drawing its marine baseline from the ABS Offshore Rules and Barge Rules. It addresses structure, stability, marine systems and safety, then adds data-centre-specific controls including fire protection and emergency shutdown arrangements for server spaces. ABS has also opened a data-centre support centre in Santa Clara, California, and previously granted approvals in principle for floating-data-centre concepts from HD Hyundai, Samsung and Hanwha. The release establishes a classification path; it does not announce a commissioned facility or publish detailed electrical, cooling or network redundancy requirements.",
+      "why_it_matters": "Moving compute offshore changes the failure model. Server infrastructure must be engineered alongside hull integrity, stability, marine power, fire boundaries and emergency shutdown rather than treated as a conventional data hall placed on a barge.",
+      "source_name": "ABS",
+      "source_url": "https://ww2.eagle.org/en/newsdetail.ba10cf17.html",
+      "source_type": "external",
+      "published_at": "2026-12-16T00:00:00Z",
+      "image": {
+        "url": "https://www.dropbox.com/scl/fo/ry05g9ow61zsroacmfdi1/AJcsXkGtzq3J8ONf0f0rJR8?dl=1&preview=2026-12-22_abs-floating-data-centers.jpg&rlkey=t1aod2y9bdclzg5y0d9y08tk8",
+        "sha256": "6941980747e217e746fa5cbef04bdffaa299c39ff38baac7a4009749c38b3d04",
+        "type": "generated",
+        "alt": "Purpose-built floating data-centre barge with weatherproof server modules, redundant power and marine cooling systems.",
+        "credit": "Ship Bytes",
+        "source_url": null,
+        "usage": "Generated editorial illustration."
+      }
+    },
+    {
+      "slug": "ccs-intelligent-navigation-approval",
+      "title": "CCS type-approves six-function intelligent navigation system",
+      "byte": "CCS Zhejiang has issued its first type approval for an intelligent navigation system after cyber, software, EMC, environmental, performance and onboard testing of route planning, warnings and autonomous collision avoidance.",
+      "summary": "The China Classification Society's Zhejiang branch has issued its first type-approval certificate for an intelligent navigation system. The approved functions cover route and speed planning and optimisation, enhanced vision, collision and grounding warnings, integrated navigation information, and autonomous navigation and collision avoidance in open water. The assessment included cybersecurity and software testing, environmental and electromagnetic-compatibility reliability tests, functional performance checks and onboard trials. The available English-language report does not name the supplier, product version, sensor interfaces, compute platform, autonomy boundary or certificate scope, and no primary English technical release was located.",
+      "why_it_matters": "The approval process explicitly tests software and cyber properties alongside environmental and EMC resilience. That is the useful signal for integrators, even though the missing certificate scope prevents a deeper architecture assessment.",
+      "source_name": "Smart Maritime Network",
+      "source_url": "https://smartmaritimenetwork.com/2026/12/18/ccs-issues-first-zhejiang-type-approval-for-intelligent-navigation-system/",
+      "source_type": "external",
+      "published_at": "2026-12-18T00:00:00Z",
+      "image": {
+        "url": "https://www.dropbox.com/scl/fo/ry05g9ow61zsroacmfdi1/AJcsXkGtzq3J8ONf0f0rJR8?dl=1&preview=2026-12-22_ccs-intelligent-navigation-approval.jpg&rlkey=t1aod2y9bdclzg5y0d9y08tk8",
+        "sha256": "d058696187694de282ff850d10d7a4c568e04d6eeaab8469e4ab5a1b2e671015",
+        "type": "generated",
+        "alt": "Integrated bridge navigation system undergoing software, sensor, EMC and environmental type-approval testing.",
+        "credit": "Ship Bytes",
+        "source_url": null,
+        "usage": "Generated editorial illustration."
+      }
+    },
+    {
+      "slug": "donsotank-remote-maintenance",
+      "title": "Donsötank adds condition-based maintenance and remote support across five tankers",
+      "byte": "A ten-year Wärtsilä agreement covers five product tankers with condition-based planning for selected equipment and 24/7 remote support where connectivity is available, alongside lifecycle maintenance and OEM services.",
+      "summary": "Donsötank has placed five product tankers, including one newbuild, under a ten-year Wärtsilä lifecycle agreement. All five vessels use Wärtsilä main and auxiliary engines. The technical scope combines condition-based maintenance planning for selected equipment with digital services and 24/7 operational remote support where connectivity is available. Planned maintenance, OEM spare parts and workshop services remain part of the service layer. Wärtsilä has not disclosed the onboard gateway, telemetry set, shore platform, data-retention model, connectivity policy or cyber controls used for the remote-support path.",
+      "why_it_matters": "This is a multi-vessel move from fixed maintenance intervals toward equipment-condition data and remote diagnosis. The unpublished data and access architecture remains material for any fleet IT team supporting the deployment.",
+      "source_name": "Wärtsilä",
+      "source_url": "https://www.wartsila.com/ind/media/news/17-12-2026-wartsila-supports-predictable-fleet-operations-for-donsotank-through-long-term-service-agreement-3825484",
+      "source_type": "external",
+      "published_at": "2026-12-17T00:00:00Z",
+      "image": {
+        "url": "https://www.dropbox.com/scl/fo/ry05g9ow61zsroacmfdi1/AJcsXkGtzq3J8ONf0f0rJR8?dl=1&preview=2026-12-22_donsotank-remote-maintenance.jpg&rlkey=t1aod2y9bdclzg5y0d9y08tk8",
+        "sha256": "20a768ea11b6aac6863affa99d0a6eca83a5cc98b2622b4a633eb4d3f13472b8",
+        "type": "generated",
+        "alt": "Tanker engine-control room sending main and auxiliary engine condition data through an onboard gateway to remote support.",
+        "credit": "Ship Bytes",
+        "source_url": null,
+        "usage": "Generated editorial illustration."
+      }
+    }
+  ]
+}
