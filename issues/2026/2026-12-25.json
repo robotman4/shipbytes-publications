@@ -1,0 +1,99 @@
+{
+  "schema_version": 1,
+  "slug": "2026-12-25",
+  "title": "Ship Bytes - December 25, 2026",
+  "subject": "Ship Bytes - Maritime tech news, one byte at a time",
+  "published_date": "2026-12-25",
+  "intro": "A Rotterdam retrofit shows what dual satellite links take to commission. ZIM connects vessel reports to DNV verification, and two IMO standards changes affect ship tracking and distress communications.",
+  "image": {
+    "url": "https://www.dropbox.com/scl/fo/ry05g9ow61zsroacmfdi1/AJcsXkGtzq3J8ONf0f0rJR8?dl=1&preview=2026-12-25_cover.jpg&rlkey=t1aod2y9bdclzg5y0d9y08tk8",
+    "sha256": "a00174a016dcc9dca83950c7b836fd1af2febdf13f44d8d934bb9f3fa9e7a9e7",
+    "type": "generated",
+    "alt": "A merchant ship’s communications mast and satellite equipment above its working deck.",
+    "credit": "Ship Bytes",
+    "source_url": null,
+    "usage": "Generated editorial illustration."
+  },
+  "stories": [
+    {
+      "slug": "satcenter-rotterdam-dual-satellite",
+      "title": "Satcenter installs OneWeb and VSAT alongside a new vessel LAN",
+      "byte": "A Rotterdam retrofit commissioned an Intellian OneWeb terminal and a Ditel VSAT link with an iDirect modem, alongside a MikroTik RB5009, three crew Wi-Fi access points and Yealink VoIP phones.",
+      "summary": "Satcenter commissioned two satellite paths during a three-day port call. The Ditel antenna on the bridge wing connects to a rack-mounted iDirect modem and antenna control unit; the flat-panel Intellian OneWeb terminal was tested before being permanently mounted on the monkey deck. Replacing an RG11 connector restored the OneWeb link after a dropout, and a separate MoCA fault was traced to its power supply. The RB5009 supplies network settings to the onboard PCs. The installer tested internet access over both bearers and inbound and outbound calling, but did not disclose failover policy, VLAN design or measured throughput.",
+      "why_it_matters": "It is a practical retrofit example with physical-layer troubleshooting and bearer-by-bearer acceptance checks. Two working links do not establish that automatic failover or traffic isolation works.",
+      "source_name": "Satcenter Engineering",
+      "source_url": "https://satcenter.tv/vsat-oneweb-installation-vessel-rotterdam-crew-wifi-voip/",
+      "source_type": "external",
+      "published_at": "2026-12-22T00:00:00Z",
+      "image": {
+        "url": "https://www.dropbox.com/scl/fo/ry05g9ow61zsroacmfdi1/AJcsXkGtzq3J8ONf0f0rJR8?dl=1&preview=2026-12-25_satcenter-rotterdam-dual-satellite.jpg&rlkey=t1aod2y9bdclzg5y0d9y08tk8",
+        "sha256": "c68fc274abdd540351a3c3306160ee0cfb18afe419ce2eb5aa17d95906e73680",
+        "type": "generated",
+        "alt": "A flat-panel satellite terminal and a separate VSAT radome mounted on a merchant ship.",
+        "credit": "Ship Bytes",
+        "source_url": null,
+        "usage": "Generated editorial illustration."
+      }
+    },
+    {
+      "slug": "weathernews-dnv-ovd-zim",
+      "title": "ZIM first to use Weathernews–DNV vessel-data integration",
+      "byte": "Weathernews connects SeaNavigator to DNV Emissions Connect through Veracity using the Operational Vessel Data standard, with ZIM as the first operator to use the connection.",
+      "summary": "Weathernews collects and validates vessel reports in Vessel Report and displays analysis in SeaNavigator. With customer authorisation, the new OVD-based connection passes relevant data through Veracity to DNV Emissions Connect for verification workflows including IMO DCS and EU MRV. Customers retain ownership of their data and DNV remains responsible for independent verification. The announcement does not specify the transport protocol, sync cadence or how corrected submissions are versioned.",
+      "why_it_matters": "The integration gives fleet teams a named data model and a handoff between reporting and assurance. For implementation, the open questions are how amended records are reconciled and how rejected transfers are surfaced.",
+      "source_name": "Weathernews",
+      "source_url": "https://global.weathernews.com/news/19305/",
+      "source_type": "external",
+      "published_at": "2026-12-21T00:00:00Z",
+      "image": {
+        "url": "https://www.dropbox.com/scl/fo/ry05g9ow61zsroacmfdi1/AJcsXkGtzq3J8ONf0f0rJR8?dl=1&preview=2026-12-25_weathernews-dnv-ovd-zim.jpg&rlkey=t1aod2y9bdclzg5y0d9y08tk8",
+        "sha256": "9b0e796e2352cb739063de2085bf652dd728ddc87ab3432bd7e77559bee33471",
+        "type": "generated",
+        "alt": "A shipboard reporting workstation beside a window overlooking a container deck.",
+        "credit": "Ship Bytes",
+        "source_url": null,
+        "usage": "Generated editorial illustration."
+      }
+    },
+    {
+      "slug": "imo-lrit-coastal-data-access",
+      "title": "IMO adopts free access to periodic LRIT reports for entitled coastal states",
+      "byte": "IMO adopted SOLAS V/19-1 amendments and revised LRIT performance standards to remove charges for eligible coastal states receiving standard periodic ship-position reports, with entry into force expected on 1 July 2028.",
+      "summary": "The change applies to standard periodic reports within an existing entitlement framework, not unrestricted public access. Existing SOLAS provisions allow coastal states to receive reports from ships within up to 1,000 nautical miles of their coastlines, subject to conditions. In the LRIT system, shipborne equipment normally sends position, time and equipment ID every six hours to the data centre designated by the flag administration, and the International LRIT Data Exchange routes messages between centres. IMO adopted resolution MSC.263(84)/Rev.2 alongside the SOLAS change. The announcement does not identify a shipboard terminal replacement or a new reporting interval.",
+      "why_it_matters": "The change is in how a regulated tracking feed is distributed and charged for. Fleet teams should distinguish it from AIS and avoid treating the amendment as a reason to replace LRIT hardware.",
+      "source_name": "International Maritime Organization",
+      "source_url": "https://www.imo.org/en/mediacentre/pressbriefings/pages/msc-112-autonomous-shipping-maritime-security.aspx",
+      "source_type": "external",
+      "published_at": "2026-12-21T00:00:00Z",
+      "image": {
+        "url": "https://www.dropbox.com/scl/fo/ry05g9ow61zsroacmfdi1/AJcsXkGtzq3J8ONf0f0rJR8?dl=1&preview=2026-12-25_imo-lrit-coastal-data-access.jpg&rlkey=t1aod2y9bdclzg5y0d9y08tk8",
+        "sha256": "a1d01abc9fc5847cbd8357e480bc710eb2348893271161ef2e82bbd5b4524679",
+        "type": "generated",
+        "alt": "Coastal monitoring workstation displaying vessel tracks on a regional maritime chart.",
+        "credit": "Ship Bytes",
+        "source_url": null,
+        "usage": "Generated editorial illustration."
+      }
+    },
+    {
+      "slug": "imo-epirb-two-way-messaging",
+      "title": "IMO adds optional two-way messaging to 406 MHz beacon standard",
+      "byte": "IMO revised the performance standard for float-free 406 MHz EPIRBs to allow compatible beacons to exchange predefined messages with rescue coordination centres.",
+      "summary": "The revision, MSC.471(101)/Rev.1, adds a two-way service as an optional capability for float-free Emergency Position-Indicating Radio Beacons. IMO describes predefined exchanges between a person in distress and a rescue coordination centre. This is not a general-purpose text channel, and the adoption does not make the feature mandatory across the installed fleet. The public briefing does not identify supported commercial models or service availability.",
+      "why_it_matters": "Emergency communications procurement now has a specific capability to verify: support for the two-way service in both the device and the rescue workflow, rather than assuming it comes with any 406 MHz beacon.",
+      "source_name": "International Maritime Organization",
+      "source_url": "https://www.imo.org/en/mediacentre/meetingsummaries/pages/msc-112-meeting-summary.aspx",
+      "source_type": "external",
+      "published_at": "2026-12-21T00:00:00Z",
+      "image": {
+        "url": "https://www.dropbox.com/scl/fo/ry05g9ow61zsroacmfdi1/AJcsXkGtzq3J8ONf0f0rJR8?dl=1&preview=2026-12-25_imo-epirb-two-way-messaging.jpg&rlkey=t1aod2y9bdclzg5y0d9y08tk8",
+        "sha256": "02c903d7665338142fb532c3d361963c56b13e67b779fcbdb158884cb9e2598b",
+        "type": "generated",
+        "alt": "An orange float-free emergency beacon in its bracket on a ship’s exterior bulkhead.",
+        "credit": "Ship Bytes",
+        "source_url": null,
+        "usage": "Generated editorial illustration."
+      }
+    }
+  ]
+}
